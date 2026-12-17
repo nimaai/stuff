@@ -34,13 +34,13 @@
 [alias]
         patch = "!f() { git add . && git can && git psf; }; f"
 [alias]
-        s = status --ignore-submodules=untracked
+	s = status
 [alias]
         sw = switch
 [alias]
         swd = switch -d
 [alias]
-        swc = switch -C
+	swc = "!f() { b=\"$1\"; shift; git switch -C \"$b\" \"$@\" && git config branch.\"$b\".remote origin && git config branch.\"$b\".merge refs/heads/\"$b\"; }; f"
 [alias]
         swr = switch --recurse-submodules
 [alias]

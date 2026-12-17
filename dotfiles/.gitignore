@@ -12,6 +12,7 @@ _vim-dadbod
 .mux.yml
 .nrepl-history
 .nrepl-port
+.playwright-mcp/
 .pryrc
 .ruby-version
 .venv
@@ -19,7 +20,6 @@ _vim-dadbod
 *.retry
 */**/tags
 cider-ci/bin/install_rbenv_version.rb
-CLAUDE.md
 database_pg.yml
 database.yml
 dev-repl
@@ -41,3 +41,4 @@ test-repl
 test-server
 test-watch
 tmp/
+worktrees/
